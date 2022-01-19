@@ -1,2 +1,2 @@
 PyYAML==5.4.1
-tinydb==4.5.2
+tinydb==4.6.1
