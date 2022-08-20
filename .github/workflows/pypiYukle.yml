@@ -5,7 +5,7 @@ name: KekikAkademi PyPI Yükleyici
 on:
   push:
     branches:
-      - "main"
+      - "master"
 
 jobs:
   PyPIYukleyici:

@@ -47,7 +47,7 @@ def json2db():
         os.makedirs('KullanilacakVeri/ilceler/')
 
     # create a new storage for the database
-    iller_db = tinydb.TinyDB("KullanilacakVeri/sehirler.json", ensure_ascii=False, indent=2)
+    iller_db = tinydb.TinyDB("KullanilacakVeri/sehirler.json", encoding="utf-8", ensure_ascii=False, indent=2, sort_keys=False)
 
     with open("GeciciVeri/sehirler.json", "r") as okunan_sehirler_verisi:
         # parse its JSON
@@ -59,7 +59,7 @@ def json2db():
         iller_db.insert(girdi)
 
     for dosya in os.listdir("GeciciVeri/ilceler/"):
-        ilce_db = tinydb.TinyDB(f"KullanilacakVeri/ilceler/{dosya}", ensure_ascii=False, indent=2)
+        ilce_db = tinydb.TinyDB(f"KullanilacakVeri/ilceler/{dosya}", encoding="utf-8", ensure_ascii=False, indent=2, sort_keys=False)
 
         with open(f"GeciciVeri/ilceler/{dosya}", "r") as okunan_ilce_verisi:
             ilce_json_verisi = json.load(okunan_ilce_verisi)

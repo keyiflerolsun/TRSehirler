@@ -33,6 +33,7 @@ pip install -U TRSehirler
 - [x] *Proje itinayla* *~* **[sarslanoglu/turkish_cities](https://github.com/sarslanoglu/turkish_cities)***'den `dızz 🐍`'lanmıştır..*
 - [x] `v0.1.0` *ile* **[Sehir](https://github.com/keyiflerolsun/TRSehirler#-sehir)** *Objesi Eklenmiştir..*
 - [x] `v0.1.1` *ile* **nesne** *statik metodu oluşturuldu..*
+- [x] `v0.1.4` *ile* *Github Aksiyonları Eklendi..*
 
 ### 🌆 Sehir
 

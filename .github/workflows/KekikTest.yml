@@ -5,11 +5,11 @@ name: TRSehirler Fonksiyon Testleri
 on:
   push:
     branches:
-      - "main"
+      - "master"
 
   pull_request:
     branches:
-      - "main"
+      - "master"
 
 jobs:
   KekikTest:

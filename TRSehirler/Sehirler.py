@@ -23,7 +23,7 @@ class Sehir(object):
     """
     def __init__(self):
         """TinyDB Modelini Sorguya Hazırladık."""
-        self.db     = TinyDB(f'{BURDAYIZ}/Veriler/sehirler.json')
+        self.db     = TinyDB(f'{BURDAYIZ}/Veriler/sehirler.json', encoding="utf-8", ensure_ascii=False, indent=2, sort_keys=False)
         self.sorgu  = Query()
 
     def il(self, il:str) -> dict:
