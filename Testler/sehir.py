@@ -1,5 +1,4 @@
-from TRSehirler import Sehir
-from attrdict import AttrDict
+from TRSehirler import SehirNesnesi, Sehir
 
 def test_sehir():
     sehir = Sehir()
@@ -105,10 +104,10 @@ def test_sehir():
     '''
 
     nesne = sehir.nesne(sehir.ilce('Lapseki'))
-    assert isinstance(nesne, AttrDict)
+    assert isinstance(nesne, SehirNesnesi)
     print(nesne)
     '''
     json verisini python nesnesine dönüştürür
 
-    AttrDict({'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']})
+    SehirNesnesi({'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']})
     '''

@@ -34,6 +34,7 @@ pip install -U TRSehirler
 - [x] `v0.1.0` *ile* **[Sehir](https://github.com/keyiflerolsun/TRSehirler#-sehir)** *Objesi Eklenmiştir..*
 - [x] `v0.1.1` *ile* **nesne** *statik metodu oluşturuldu..*
 - [x] `v0.1.4` *ile* *Github Aksiyonları Eklendi..*
+- [x] `v0.1.5` *ile* `attrdict` *Bağımlılığı Kaldırıldı..*
 
 ### 🌆 Sehir
 
@@ -132,7 +133,7 @@ print(sehir.nesne(sehir.ilce('Lapseki')))
 '''
 json verisini python nesnesine dönüştürür
 
-AttrDict({'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']})
+SehirNesnesi({'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']})
 '''
 ```
 

@@ -2,7 +2,7 @@
 
 from tinydb   import TinyDB, Query
 from tabulate import tabulate
-from attrdict import AttrDict
+from .        import SehirNesnesi
 import json, os
 
 BURDAYIZ = os.path.dirname(os.path.abspath(__file__))
@@ -21,6 +21,9 @@ class Sehir(object):
         .tablo(veri:dict) -> str:
         .anahtarlar(veri:dict) -> list:
     """
+    def __repr__(self) -> str:
+        return f"{__class__.__name__} Sınıfı -- Türkiye Cumhuriyeti Devleti Şehirlerini; İl, Plaka, Telefon veya İlçe bilgisinden bulun.."
+
     def __init__(self):
         """TinyDB Modelini Sorguya Hazırladık."""
         self.db     = TinyDB(f'{BURDAYIZ}/Veriler/sehirler.json', encoding="utf-8", ensure_ascii=False, indent=2, sort_keys=False)
@@ -171,7 +174,7 @@ class Sehir(object):
         return list(veri.keys())
 
     @staticmethod
-    def nesne(veri) -> AttrDict:
+    def nesne(veri) -> SehirNesnesi:
         """
         json verisini python nesnesine dönüştürür
 
@@ -179,6 +182,6 @@ class Sehir(object):
             veri : sehir.plaka(17)
 
         Dönüş:
-            AttrDict: AttrDict({'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']})
+            Sehir: SehirNesnesi({'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']})
         """
-        return AttrDict(veri)
+        return SehirNesnesi(veri)
