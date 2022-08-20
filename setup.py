@@ -1,7 +1,7 @@
 # Bu araç @keyiflerolsun tarafından | @KekikAkademi için yazılmıştır.
 
 from setuptools import setup
-from io import open
+from io         import open
 
 setup(
     author       = 'keyiflerolsun',
@@ -10,7 +10,7 @@ setup(
     packages     = ['TRSehirler'],
 
     name         = 'TRSehirler',
-    version      = '0.1.3',
+    version      = '0.1.4',
     url          = 'https://github.com/keyiflerolsun/TRSehirler',
     description  = 'Türkiye Cumhuriyeti Devleti Şehirlerini; İl, Plaka, Telefon veya İlçe bilgisinden bulun..',
     keywords     = ['TRSehirler', 'KekikAkademi', 'keyiflerolsun'],
@@ -28,6 +28,8 @@ setup(
 
     python_requires     = '>=3.6',
     install_requires    = [
+        "setuptools",
+        "wheel",
         "tinydb",
         "tabulate",
         "attrdict"
