@@ -35,6 +35,7 @@ pip install -U TRSehirler
 - [x] `v0.1.1` *ile* **nesne** *statik metodu oluşturuldu..*
 - [x] `v0.1.4` *ile* *Github Aksiyonları Eklendi..*
 - [x] `v0.1.5` *ile* `attrdict` *Bağımlılığı Kaldırıldı..*
+- [x] `v0.1.7` *ile* *[Nesne](https://github.com/keyiflerolsun/Kekik#nesne) Eklendi..*
 
 ### 🌆 Sehir
 

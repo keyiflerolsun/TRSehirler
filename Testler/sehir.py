@@ -1,4 +1,5 @@
-from TRSehirler import Nesne, Sehir
+from TRSehirler import Sehir
+from Kekik      import Nesne
 
 def test_sehir():
     sehir = Sehir()
@@ -103,7 +104,7 @@ def test_sehir():
     ['plaka', 'il', 'telefon', 'buyuksehir_den_beri', 'bolge', 'ilceler']
     '''
 
-    nesne = sehir.nesne(sehir.ilce('Lapseki'))
+    nesne:Nesne = sehir.nesne(sehir.ilce('Lapseki'))
     assert isinstance(nesne, Nesne)
     print(nesne)
     '''
