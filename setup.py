@@ -10,7 +10,7 @@ setup(
     packages     = ['TRSehirler'],
 
     name         = 'TRSehirler',
-    version      = '0.1.5',
+    version      = '0.1.6',
     url          = 'https://github.com/keyiflerolsun/TRSehirler',
     description  = 'Türkiye Cumhuriyeti Devleti Şehirlerini; İl, Plaka, Telefon veya İlçe bilgisinden bulun..',
     keywords     = ['TRSehirler', 'KekikAkademi', 'keyiflerolsun'],
@@ -26,10 +26,11 @@ setup(
         'Programming Language :: Python :: 3'
     ],
 
-    python_requires     = '>=3.6',
+    python_requires     = '>=3.10',
     install_requires    = [
         "setuptools",
         "wheel",
+        "Kekik",
         "tinydb",
         "tabulate"
     ]

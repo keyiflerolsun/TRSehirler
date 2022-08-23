@@ -2,7 +2,7 @@
 
 from tinydb   import TinyDB, Query
 from tabulate import tabulate
-from .        import SehirNesnesi
+from Kekik    import Nesne
 import json, os
 
 BURDAYIZ = os.path.dirname(os.path.abspath(__file__))
@@ -174,7 +174,7 @@ class Sehir(object):
         return list(veri.keys())
 
     @staticmethod
-    def nesne(veri) -> SehirNesnesi:
+    def nesne(veri) -> Nesne:
         """
         json verisini python nesnesine dönüştürür
 
@@ -182,6 +182,6 @@ class Sehir(object):
             veri : sehir.plaka(17)
 
         Dönüş:
-            Sehir: SehirNesnesi({'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']})
+            Sehir: Nesne({'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']})
         """
-        return SehirNesnesi(veri)
+        return Nesne(veri)
