@@ -4,6 +4,7 @@ from tinydb   import TinyDB, Query
 from tabulate import tabulate
 from Kekik    import Nesne
 import json, os
+from re import IGNORECASE
 
 BURDAYIZ = os.path.dirname(os.path.abspath(__file__))
 
@@ -40,7 +41,7 @@ class Sehir(object):
             dict: {'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']}
         """
         try:
-            return self.db.search(self.sorgu.il == il.capitalize())[0]
+            return self.db.search(self.sorgu.il.matches(il, flags=IGNORECASE))[0]
         except IndexError:
             return {"Hata": f"'{il}' | diye bir il bulunamadı.."}
 

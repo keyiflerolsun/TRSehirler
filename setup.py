@@ -10,7 +10,7 @@ setup(
     packages     = ['TRSehirler'],
 
     name         = 'TRSehirler',
-    version      = '0.1.7',
+    version      = '0.1.8',
     url          = 'https://github.com/keyiflerolsun/TRSehirler',
     description  = 'Türkiye Cumhuriyeti Devleti Şehirlerini; İl, Plaka, Telefon veya İlçe bilgisinden bulun..',
     keywords     = ['TRSehirler', 'KekikAkademi', 'keyiflerolsun'],
