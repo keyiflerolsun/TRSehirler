@@ -1,142 +1,78 @@
 # 🏙️ TRSehirler
 
-![Repo Boyutu](https://img.shields.io/github/repo-size/keyiflerolsun/TRSehirler)
-![Görüntülenme](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/keyiflerolsun/TRSehirler&title=Görüntülenme)
+[![Boyut](https://img.shields.io/github/repo-size/keyiflerolsun/TRSehirler?logo=git&logoColor=white&label=Boyut)](#)
+[![Görüntülenme](https://komarev.com/ghpvc/?username=keyiflerolsun-TRSehirler&label=Görüntülenme&color=007ec6&style=flat)](#)
 <a href="https://KekikAkademi.org/Kahve" target="_blank"><img src="https://img.shields.io/badge/☕️-Kahve Ismarla-ffdd00" title="☕️ Kahve Ismarla" style="padding-left:5px;"></a>
-[![Gitpod](https://img.shields.io/badge/Gitpod-Çalıştır-blue?logo=gitpod)](https://gitpod.io/#https://github.com/keyiflerolsun/TRSehirler)
-[![Repl.it](https://img.shields.io/badge/Replit-Çalıştır-green?logo=replit)](https://repl.it/github/keyiflerolsun/TRSehirler)
 
-![PyPI - Python Version](https://img.shields.io/pypi/pyversions/TRSehirler)
-![PyPI - Status](https://img.shields.io/pypi/status/TRSehirler)
-![PyPI](https://img.shields.io/pypi/v/TRSehirler)
-![PyPI - Downloads](https://img.shields.io/pypi/dm/TRSehirler)
-![PyPI - Wheel](https://img.shields.io/pypi/wheel/TRSehirler)
-![PyPI - License](https://img.shields.io/pypi/l/TRSehirler)
+[![PyPI](https://img.shields.io/pypi/v/TRSehirler?logo=pypi&logoColor=white&label=PyPI)](https://pypi.org/project/TRSehirler)
+[![PyPI - Yüklenme](https://img.shields.io/pypi/dm/TRSehirler?logo=pypi&logoColor=white&label=Yüklenme)](https://pypi.org/project/TRSehirler)
+[![Python Version](https://img.shields.io/pypi/pyversions/TRSehirler?logo=python&logoColor=white&label=Python)](#)
+[![Lisans](https://img.shields.io/pypi/l/TRSehirler?logo=gnu&logoColor=white&label=Lisans)](#)
+[![PyPI Yükle](https://github.com/keyiflerolsun/TRSehirler/actions/workflows/pypiYukle.yml/badge.svg)](https://github.com/keyiflerolsun/TRSehirler/actions/workflows/pypiYukle.yml)
 
-*Türkiye Cumhuriyeti Devleti Şehirlerini; İl, Plaka, Telefon veya İlçe bilgisinden bulun..*
-
-[![ForTheBadge made-with-python](http://ForTheBadge.com/images/badges/made-with-python.svg)](https://www.python.org/)
-[![ForTheBadge built-with-love](http://ForTheBadge.com/images/badges/built-with-love.svg)](https://GitHub.com/keyiflerolsun/)
-
-## 🚀 Kurulum
-
-```bash
-# Yüklemek
-pip install TRSehirler
-
-# Güncellemek
-pip install -U TRSehirler
-```
-
-## 📝 Proje İlerlemesi
-
-- [x] *Proje itinayla* *~* **[sarslanoglu/turkish_cities](https://github.com/sarslanoglu/turkish_cities)***'den `dızz 🐍`'lanmıştır..*
-- [x] `v0.1.0` *ile* **[Sehir](https://github.com/keyiflerolsun/TRSehirler#-sehir)** *Objesi Eklenmiştir..*
-- [x] `v0.1.1` *ile* **nesne** *statik metodu oluşturuldu..*
-- [x] `v0.1.4` *ile* *Github Aksiyonları Eklendi..*
-- [x] `v0.1.5` *ile* `attrdict` *Bağımlılığı Kaldırıldı..*
-- [x] `v0.1.7` *ile* *[Nesne](https://github.com/keyiflerolsun/Kekik#nesne) Eklendi..*
-
-### 🌆 Sehir
+*Türkiye'nin 81 ili, 973 ilçesi ve 73.280 mahalle ile köyü; plakadan, alan kodundan ya da yazının içinden. Bağımlılığı yok, ağa çıkmaz.*
 
 ```python
-from TRSehirler import Sehir
+from TRSehirler import bul, il, mahalleler, telefon
 
-sehir = Sehir()
-
-print(sehir.il('Çanakkale'))
-'''
-İl ile il Sorgusu
-
-{'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']}
-'''
-
-print(sehir.plaka(17))
-'''
-Plaka ile il Sorgusu
-
-{'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']}
-'''
-
-print(sehir.telefon(286))
-'''
-Telefon Kodu ile il Sorgusu
-
-{'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']}
-'''
-
-print(sehir.ilce('Lapseki'))
-'''
-İlçe ile il Sorgusu
-
-{'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']}
-'''
-
-##
-
-print(sehir.gorsel(sehir.plaka(17)))
-'''
-json verisini insanın okuyabileceği formatta döndürür
-
-{
-  "plaka": 17,
-  "il": "Çanakkale",
-  "telefon": 286,
-  "buyuksehir_den_beri": null,
-  "bolge": "Marmara",
-  "ilceler": [
-    "Ayvacık",
-    "Bayramiç",
-    "Biga",
-    "Bozcaada",
-    "Çan",
-    "Eceabat",
-    "Ezine",
-    "Gelibolu",
-    "Gökçeada",
-    "Lapseki",
-    "Merkez",
-    "Yenice"
-  ]
-}
-'''
-
-print(sehir.tablo(sehir.telefon(286)))
-'''
-Tabulate verisi döndürür
-
-+-----------+
-| ilceler   |
-|-----------|
-| Ayvacık   |
-| Bayramiç  |
-| Biga      |
-| Bozcaada  |
-| Çan       |
-| Eceabat   |
-| Ezine     |
-| Gelibolu  |
-| Gökçeada  |
-| Lapseki   |
-| Merkez    |
-| Yenice    |
-+-----------+
-'''
-
-print(sehir.anahtarlar(sehir.ilce('Lapseki')))
-'''
-Var olan anahtarları döndürür
-
-['plaka', 'il', 'telefon', 'buyuksehir_den_beri', 'bolge', 'ilceler']
-'''
-
-print(sehir.nesne(sehir.ilce('Lapseki')))
-'''
-json verisini python nesnesine dönüştürür
-
-Nesne({'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': None, 'bolge': 'Marmara', 'ilceler': ['Ayvacık', 'Bayramiç', 'Biga', 'Bozcaada', 'Çan', 'Eceabat', 'Ezine', 'Gelibolu', 'Gökçeada', 'Lapseki', 'Merkez', 'Yenice']})
-'''
+il("izmir").plaka                          # 35
+il(17).ilceler                             # ('Ayvacık', 'Bayramiç', 'Biga', …)
+telefon(212).ad                            # 'İstanbul'
+bul("Ümraniye'de nöbetçi eczane").ilceler  # (Ilce(il='İstanbul', ad='Ümraniye'),)
+mahalleler("Konya", "Akşehir")[0]          # Mahalle(ad='Alanyurt Mah', semt='Akşehir', posta_kodu='42570')
 ```
+
+```bash
+uvx trsehirler il izmir
+uvx trsehirler bul "Ümraniye'de nöbetçi eczane" --json
+uvx trsehirler mahalleler Konya Akşehir
+```
+
+## Ne yapmak istiyorsan
+
+| Amaç | Yol |
+|---|---|
+| Projeye ekle | `uv add TRSehirler` ya da `pip install TRSehirler` (Python 3.14+) |
+| Komutu kalıcı kur | `uv tool install TRSehirler`, sonra `trsehirler --help` |
+| Betikten ya da ajandan kullan | `--json` tek JSON yazar; çıkış kodu 0 bulundu, 1 bulunamadı, 2 yanlış kullanım |
+| async kodda kullan | async kodda da doğrudan çağrılır, `await` gerekmez |
+| Depoda çalış | `make` yaz |
+
+## İşlevler
+
+| İşlev | Döner | Bulunamazsa |
+|---|---|---|
+| `il(ad ya da plaka)` | `Il`: `plaka`, `ad`, `telefon`, `bolge`, `buyuksehir` (yıl), `ilceler` | `None` |
+| `telefon(alan kodu)` | `Il` | `None` |
+| `bul(yazı)` | `Yer`: `il`, `ilceler`, `kalan` | `il` ve `ilceler` boş |
+| `mahalleler(il, ilçe)` | `Mahalle` listesi: `ad`, `semt`, `posta_kodu` | boş |
+| `ILLER` | plaka sırasıyla 81 `Il` | |
+| `Bulucu(tablo)` | `bul`un kurallarıyla kendi il ve ilçe tablonda arar | |
+
+- Büyük küçük harf, Türkçe harf ve boşluk ayrımı yoktur: `IZMIR`, `izmir` ve `İzmir` aynıdır. `Afyon`, `Antep`, `İçel`, `Maraş` ve `Urfa` ile `Eyüp`, `Kazan` ve `Ondokuzmayıs` da bulunur.
+- `bul` ekleri tanır (`Ümraniye'de`, `umraniyedeki`) ve aynı adı taşıyan ilçelerin hepsini verir: `Ereğli` Konya'da da Zonguldak'ta da vardır.
+- `Of`, `Kaş`, `Pazar` gibi gündelik sözcük olan ilçeler cümle içinde tek başına yer sayılmaz; iliyle ya da kesme işaretli ekiyle yazılınca bulunur.
+
+## Veri
+
+Mahalle, köy ve posta kodları PTT'nin 22 Kasım 2021 tarihli listesidir; sonraki değişiklikler yoktur. Resmî işlemde [güncel kaynağa](https://postakodu.ptt.gov.tr) bakın.
+Bütün tablolar [sarslanoglu/turkish_cities](https://github.com/sarslanoglu/turkish_cities) (MIT) verisinden türedi.
+
+## 0.1.8 ve öncesinden geçiş
+
+`Sehir` sınıfı kalktı. Eski sürüm PyPI'de duruyor: `pip install TRSehirler==0.1.8`.
+
+| 0.1.8 ve öncesi | Tarihli sürümler |
+|---|---|
+| `Sehir().il("Çanakkale")` | `il("Çanakkale")` |
+| `Sehir().plaka(17)` | `il(17)` |
+| `Sehir().telefon(286)` | `telefon(286)` |
+| `Sehir().ilce("Lapseki")` | `bul("Lapseki")` |
+| `sehir.gorsel(…)`, `sehir.tablo(…)` | `trsehirler il 17`, `trsehirler il 17 --json` |
+| `sehir.anahtarlar()` | `Il._fields` |
+| `sehir.nesne(…).il` | `il(17).ad` |
+| `{"Hata": …}` | `None` ya da boş sonuç |
+| `"Afyon"` | `"Afyonkarahisar"` (`il("afyon")` yine bulur) |
 
 ## 💸 Bağış Yap
 
@@ -144,7 +80,7 @@ Nesne({'plaka': 17, 'il': 'Çanakkale', 'telefon': 286, 'buyuksehir_den_beri': N
 
 ## 🌐 Telif Hakkı ve Lisans
 
-* *Copyright (C) 2022 by* [keyiflerolsun](https://github.com/keyiflerolsun) ❤️️
+* *Copyright (C) 2020 by* [keyiflerolsun](https://github.com/keyiflerolsun) ❤️️
 * [GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007](https://github.com/keyiflerolsun/TRSehirler/blob/master/LICENSE) *Koşullarına göre lisanslanmıştır..*
 
 ## ♻️ İletişim

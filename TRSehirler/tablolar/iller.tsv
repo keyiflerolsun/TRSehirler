@@ -1,0 +1,81 @@
+1	Adana	322	Akdeniz	1986	Aladağ|Ceyhan|Çukurova|Feke|İmamoğlu|Karaisalı|Karataş|Kozan|Pozantı|Saimbeyli|Sarıçam|Seyhan|Tufanbeyli|Yumurtalık|Yüreğir
+2	Adıyaman	416	Güneydoğu Anadolu		Besni|Çelikhan|Gerger|Gölbaşı|Kahta|Merkez|Samsat|Sincik|Tut
+3	Afyonkarahisar	272	Ege		Başmakçı|Bayat|Bolvadin|Çay|Çobanlar|Dazkırı|Dinar|Emirdağ|Evciler|Hocalar|İhsaniye|İscehisar|Kızılören|Merkez|Sandıklı|Sinanpaşa|Sultandağı|Şuhut
+4	Ağrı	472	Doğu Anadolu		Diyadin|Doğubayazıt|Eleşkirt|Hamur|Merkez|Patnos|Taşlıçay|Tutak
+5	Amasya	358	Karadeniz		Göynücek|Gümüşhacıköy|Hamamözü|Merkez|Merzifon|Suluova|Taşova
+6	Ankara	312	İç Anadolu	1984	Akyurt|Altındağ|Ayaş|Bala|Beypazarı|Çamlıdere|Çankaya|Çubuk|Elmadağ|Etimesgut|Evren|Gölbaşı|Güdül|Haymana|Kahramankazan|Kalecik|Keçiören|Kızılcahamam|Mamak|Nallıhan|Polatlı|Pursaklar|Sincan|Şereflikoçhisar|Yenimahalle
+7	Antalya	242	Akdeniz	1993	Akseki|Aksu|Alanya|Demre|Döşemealtı|Elmalı|Finike|Gazipaşa|Gündoğmuş|İbradı|Kaş|Kemer|Kepez|Konyaaltı|Korkuteli|Kumluca|Manavgat|Muratpaşa|Serik
+8	Artvin	466	Karadeniz		Ardanuç|Arhavi|Borçka|Hopa|Kemalpaşa|Merkez|Murgul|Şavşat|Yusufeli
+9	Aydın	256	Ege	2012	Bozdoğan|Buharkent|Çine|Didim|Efeler|Germencik|İncirliova|Karacasu|Karpuzlu|Koçarlı|Köşk|Kuşadası|Kuyucak|Nazilli|Söke|Sultanhisar|Yenipazar
+10	Balıkesir	266	Marmara	2012	Altıeylül|Ayvalık|Balya|Bandırma|Bigadiç|Burhaniye|Dursunbey|Edremit|Erdek|Gömeç|Gönen|Havran|İvrindi|Karesi|Kepsut|Manyas|Marmara|Savaştepe|Sındırgı|Susurluk
+11	Bilecik	228	Marmara		Bozüyük|Gölpazarı|İnhisar|Merkez|Osmaneli|Pazaryeri|Söğüt|Yenipazar
+12	Bingöl	426	Doğu Anadolu		Adaklı|Genç|Karlıova|Kiğı|Merkez|Solhan|Yayladere|Yedisu
+13	Bitlis	434	Doğu Anadolu		Adilcevaz|Ahlat|Güroymak|Hizan|Merkez|Mutki|Tatvan
+14	Bolu	374	Karadeniz		Dörtdivan|Gerede|Göynük|Kıbrıscık|Mengen|Merkez|Mudurnu|Seben|Yeniçağa
+15	Burdur	248	Akdeniz		Ağlasun|Altınyayla|Bucak|Çavdır|Çeltikçi|Gölhisar|Karamanlı|Kemer|Merkez|Tefenni|Yeşilova
+16	Bursa	224	Marmara	1987	Büyükorhan|Gemlik|Gürsu|Harmancık|İnegöl|İznik|Karacabey|Keles|Kestel|Mudanya|Mustafakemalpaşa|Nilüfer|Orhaneli|Orhangazi|Osmangazi|Yenişehir|Yıldırım
+17	Çanakkale	286	Marmara		Ayvacık|Bayramiç|Biga|Bozcaada|Çan|Eceabat|Ezine|Gelibolu|Gökçeada|Lapseki|Merkez|Yenice
+18	Çankırı	376	İç Anadolu		Atkaracalar|Bayramören|Çerkeş|Eldivan|Ilgaz|Kızılırmak|Korgun|Kurşunlu|Merkez|Orta|Şabanözü|Yapraklı
+19	Çorum	364	Karadeniz		Alaca|Bayat|Boğazkale|Dodurga|İskilip|Kargı|Laçin|Mecitözü|Merkez|Oğuzlar|Ortaköy|Osmancık|Sungurlu|Uğurludağ
+20	Denizli	258	Ege	2012	Acıpayam|Babadağ|Baklan|Bekilli|Beyağaç|Bozkurt|Buldan|Çal|Çameli|Çardak|Çivril|Güney|Honaz|Kale|Merkezefendi|Pamukkale|Sarayköy|Serinhisar|Tavas
+21	Diyarbakır	412	Güneydoğu Anadolu	1993	Bağlar|Bismil|Çermik|Çınar|Çüngüş|Dicle|Eğil|Ergani|Hani|Hazro|Kayapınar|Kocaköy|Kulp|Lice|Silvan|Sur|Yenişehir
+22	Edirne	284	Marmara		Enez|Havsa|İpsala|Keşan|Lalapaşa|Meriç|Merkez|Süloğlu|Uzunköprü
+23	Elazığ	424	Doğu Anadolu		Ağın|Alacakaya|Arıcak|Baskil|Karakoçan|Keban|Kovancılar|Maden|Merkez|Palu|Sivrice
+24	Erzincan	446	Doğu Anadolu		Çayırlı|İliç|Kemah|Kemaliye|Merkez|Otlukbeli|Refahiye|Tercan|Üzümlü
+25	Erzurum	442	Doğu Anadolu	1993	Aşkale|Aziziye|Çat|Hınıs|Horasan|İspir|Karaçoban|Karayazı|Köprüköy|Narman|Oltu|Olur|Palandöken|Pasinler|Pazaryolu|Şenkaya|Tekman|Tortum|Uzundere|Yakutiye
+26	Eskişehir	222	İç Anadolu	1993	Alpu|Beylikova|Çifteler|Günyüzü|Han|İnönü|Mahmudiye|Mihalgazi|Mihalıççık|Odunpazarı|Sarıcakaya|Seyitgazi|Sivrihisar|Tepebaşı
+27	Gaziantep	342	Güneydoğu Anadolu	1987	Araban|İslahiye|Karkamış|Nizip|Nurdağı|Oğuzeli|Şahinbey|Şehitkamil|Yavuzeli
+28	Giresun	454	Karadeniz		Alucra|Bulancak|Çamoluk|Çanakçı|Dereli|Doğankent|Espiye|Eynesil|Görele|Güce|Keşap|Merkez|Piraziz|Şebinkarahisar|Tirebolu|Yağlıdere
+29	Gümüşhane	456	Karadeniz		Kelkit|Köse|Kürtün|Merkez|Şiran|Torul
+30	Hakkari	438	Doğu Anadolu		Çukurca|Derecik|Merkez|Şemdinli|Yüksekova
+31	Hatay	326	Akdeniz	2012	Altınözü|Antakya|Arsuz|Belen|Defne|Dörtyol|Erzin|Hassa|İskenderun|Kırıkhan|Kumlu|Payas|Reyhanlı|Samandağ|Yayladağı
+32	Isparta	246	Akdeniz		Aksu|Atabey|Eğirdir|Gelendost|Gönen|Keçiborlu|Merkez|Senirkent|Sütçüler|Şarkikaraağaç|Uluborlu|Yalvaç|Yenişarbademli
+33	Mersin	324	Akdeniz	1993	Akdeniz|Anamur|Aydıncık|Bozyazı|Çamlıyayla|Erdemli|Gülnar|Mezitli|Mut|Silifke|Tarsus|Toroslar|Yenişehir
+34	İstanbul	212 216	Marmara	1984	Adalar|Arnavutköy|Ataşehir|Avcılar|Bağcılar|Bahçelievler|Bakırköy|Başakşehir|Bayrampaşa|Beşiktaş|Beykoz|Beylikdüzü|Beyoğlu|Büyükçekmece|Çatalca|Çekmeköy|Esenler|Esenyurt|Eyüpsultan|Fatih|Gaziosmanpaşa|Güngören|Kadıköy|Kağıthane|Kartal|Küçükçekmece|Maltepe|Pendik|Sancaktepe|Sarıyer|Silivri|Sultanbeyli|Sultangazi|Şile|Şişli|Tuzla|Ümraniye|Üsküdar|Zeytinburnu
+35	İzmir	232	Ege	1984	Aliağa|Balçova|Bayındır|Bayraklı|Bergama|Beydağ|Bornova|Buca|Çeşme|Çiğli|Dikili|Foça|Gaziemir|Güzelbahçe|Karabağlar|Karaburun|Karşıyaka|Kemalpaşa|Kınık|Kiraz|Konak|Menderes|Menemen|Narlıdere|Ödemiş|Seferihisar|Selçuk|Tire|Torbalı|Urla
+36	Kars	474	Doğu Anadolu		Akyaka|Arpaçay|Digor|Kağızman|Merkez|Sarıkamış|Selim|Susuz
+37	Kastamonu	366	Karadeniz		Abana|Ağlı|Araç|Azdavay|Bozkurt|Cide|Çatalzeytin|Daday|Devrekani|Doğanyurt|Hanönü|İhsangazi|İnebolu|Küre|Merkez|Pınarbaşı|Seydiler|Şenpazar|Taşköprü|Tosya
+38	Kayseri	352	İç Anadolu	1988	Akkışla|Bünyan|Develi|Felahiye|Hacılar|İncesu|Kocasinan|Melikgazi|Özvatan|Pınarbaşı|Sarıoğlan|Sarız|Talas|Tomarza|Yahyalı|Yeşilhisar
+39	Kırklareli	288	Marmara		Babaeski|Demirköy|Kofçaz|Lüleburgaz|Merkez|Pehlivanköy|Pınarhisar|Vize
+40	Kırşehir	386	İç Anadolu		Akçakent|Akpınar|Boztepe|Çiçekdağı|Kaman|Merkez|Mucur
+41	Kocaeli	262	Marmara	1993	Başiskele|Çayırova|Darıca|Derince|Dilovası|Gebze|Gölcük|İzmit|Kandıra|Karamürsel|Kartepe|Körfez
+42	Konya	332	İç Anadolu	1987	Ahırlı|Akören|Akşehir|Altınekin|Beyşehir|Bozkır|Cihanbeyli|Çeltik|Çumra|Derbent|Derebucak|Doğanhisar|Emirgazi|Ereğli|Güneysınır|Hadim|Halkapınar|Hüyük|Ilgın|Kadınhanı|Karapınar|Karatay|Kulu|Meram|Sarayönü|Selçuklu|Seydişehir|Taşkent|Tuzlukçu|Yalıhüyük|Yunak
+43	Kütahya	274	Ege		Altıntaş|Aslanapa|Çavdarhisar|Domaniç|Dumlupınar|Emet|Gediz|Hisarcık|Merkez|Pazarlar|Simav|Şaphane|Tavşanlı
+44	Malatya	422	Doğu Anadolu	2012	Akçadağ|Arapgir|Arguvan|Battalgazi|Darende|Doğanşehir|Doğanyol|Hekimhan|Kale|Kuluncak|Pütürge|Yazıhan|Yeşilyurt
+45	Manisa	236	Ege	2012	Ahmetli|Akhisar|Alaşehir|Demirci|Gölmarmara|Gördes|Kırkağaç|Köprübaşı|Kula|Salihli|Sarıgöl|Saruhanlı|Selendi|Soma|Şehzadeler|Turgutlu|Yunusemre
+46	Kahramanmaraş	344	Akdeniz	2012	Afşin|Andırın|Çağlayancerit|Dulkadiroğlu|Ekinözü|Elbistan|Göksun|Nurhak|Onikişubat|Pazarcık|Türkoğlu
+47	Mardin	482	Güneydoğu Anadolu	2012	Artuklu|Dargeçit|Derik|Kızıltepe|Mazıdağı|Midyat|Nusaybin|Ömerli|Savur|Yeşilli
+48	Muğla	252	Ege	2012	Bodrum|Dalaman|Datça|Fethiye|Kavaklıdere|Köyceğiz|Marmaris|Menteşe|Milas|Ortaca|Seydikemer|Ula|Yatağan
+49	Muş	436	Doğu Anadolu		Bulanık|Hasköy|Korkut|Malazgirt|Merkez|Varto
+50	Nevşehir	384	İç Anadolu		Acıgöl|Avanos|Derinkuyu|Gülşehir|Hacıbektaş|Kozaklı|Merkez|Ürgüp
+51	Niğde	388	İç Anadolu		Altunhisar|Bor|Çamardı|Çiftlik|Merkez|Ulukışla
+52	Ordu	452	Karadeniz	2012	Akkuş|Altınordu|Aybastı|Çamaş|Çatalpınar|Çaybaşı|Fatsa|Gölköy|Gülyalı|Gürgentepe|İkizce|Kabadüz|Kabataş|Korgan|Kumru|Mesudiye|Perşembe|Ulubey|Ünye
+53	Rize	464	Karadeniz		Ardeşen|Çamlıhemşin|Çayeli|Derepazarı|Fındıklı|Güneysu|Hemşin|İkizdere|İyidere|Kalkandere|Merkez|Pazar
+54	Sakarya	264	Marmara	2000	Adapazarı|Akyazı|Arifiye|Erenler|Ferizli|Geyve|Hendek|Karapürçek|Karasu|Kaynarca|Kocaali|Pamukova|Sapanca|Serdivan|Söğütlü|Taraklı
+55	Samsun	362	Karadeniz	1993	19 Mayıs|Alaçam|Asarcık|Atakum|Ayvacık|Bafra|Canik|Çarşamba|Havza|İlkadım|Kavak|Ladik|Salıpazarı|Tekkeköy|Terme|Vezirköprü|Yakakent
+56	Siirt	484	Güneydoğu Anadolu		Baykan|Eruh|Kurtalan|Merkez|Pervari|Şirvan|Tillo
+57	Sinop	368	Karadeniz		Ayancık|Boyabat|Dikmen|Durağan|Erfelek|Gerze|Merkez|Saraydüzü|Türkeli
+58	Sivas	346	İç Anadolu		Akıncılar|Altınyayla|Divriği|Doğanşar|Gemerek|Gölova|Gürün|Hafik|İmranlı|Kangal|Koyulhisar|Merkez|Suşehri|Şarkışla|Ulaş|Yıldızeli|Zara
+59	Tekirdağ	282	Marmara	2012	Çerkezköy|Çorlu|Ergene|Hayrabolu|Kapaklı|Malkara|Marmaraereğlisi|Muratlı|Saray|Süleymanpaşa|Şarköy
+60	Tokat	356	Karadeniz		Almus|Artova|Başçiftlik|Erbaa|Merkez|Niksar|Pazar|Reşadiye|Sulusaray|Turhal|Yeşilyurt|Zile
+61	Trabzon	462	Karadeniz	2012	Akçaabat|Araklı|Arsin|Beşikdüzü|Çarşıbaşı|Çaykara|Dernekpazarı|Düzköy|Hayrat|Köprübaşı|Maçka|Of|Ortahisar|Sürmene|Şalpazarı|Tonya|Vakfıkebir|Yomra
+62	Tunceli	428	Doğu Anadolu		Çemişgezek|Hozat|Mazgirt|Merkez|Nazımiye|Ovacık|Pertek|Pülümür
+63	Şanlıurfa	414	Güneydoğu Anadolu	2012	Akçakale|Birecik|Bozova|Ceylanpınar|Eyyübiye|Halfeti|Haliliye|Harran|Hilvan|Karaköprü|Siverek|Suruç|Viranşehir
+64	Uşak	276	Ege		Banaz|Eşme|Karahallı|Merkez|Sivaslı|Ulubey
+65	Van	432	Doğu Anadolu	2012	Bahçesaray|Başkale|Çaldıran|Çatak|Edremit|Erciş|Gevaş|Gürpınar|İpekyolu|Muradiye|Özalp|Saray|Tuşba
+66	Yozgat	354	İç Anadolu		Akdağmadeni|Aydıncık|Boğazlıyan|Çandır|Çayıralan|Çekerek|Kadışehri|Merkez|Saraykent|Sarıkaya|Sorgun|Şefaatli|Yenifakılı|Yerköy
+67	Zonguldak	372	Karadeniz		Alaplı|Çaycuma|Devrek|Ereğli|Gökçebey|Kilimli|Kozlu|Merkez
+68	Aksaray	382	İç Anadolu		Ağaçören|Eskil|Gülağaç|Güzelyurt|Merkez|Ortaköy|Sarıyahşi|Sultanhanı
+69	Bayburt	458	Karadeniz		Aydıntepe|Demirözü|Merkez
+70	Karaman	338	İç Anadolu		Ayrancı|Başyayla|Ermenek|Kazımkarabekir|Merkez|Sarıveliler
+71	Kırıkkale	318	İç Anadolu		Bahşılı|Balışeyh|Çelebi|Delice|Karakeçili|Keskin|Merkez|Sulakyurt|Yahşihan
+72	Batman	488	Güneydoğu Anadolu		Beşiri|Gercüş|Hasankeyf|Kozluk|Merkez|Sason
+73	Şırnak	486	Güneydoğu Anadolu		Beytüşşebap|Cizre|Güçlükonak|İdil|Merkez|Silopi|Uludere
+74	Bartın	378	Karadeniz		Amasra|Kurucaşile|Merkez|Ulus
+75	Ardahan	478	Doğu Anadolu		Çıldır|Damal|Göle|Hanak|Merkez|Posof
+76	Iğdır	476	Doğu Anadolu		Aralık|Karakoyunlu|Merkez|Tuzluca
+77	Yalova	226	Marmara		Altınova|Armutlu|Çınarcık|Çiftlikköy|Merkez|Termal
+78	Karabük	370	Karadeniz		Eflani|Eskipazar|Merkez|Ovacık|Safranbolu|Yenice
+79	Kilis	348	Güneydoğu Anadolu		Elbeyli|Merkez|Musabeyli|Polateli
+80	Osmaniye	328	Akdeniz		Bahçe|Düziçi|Hasanbeyli|Kadirli|Merkez|Sumbas|Toprakkale
+81	Düzce	380	Karadeniz		Akçakoca|Cumayeri|Çilimli|Gölyaka|Gümüşova|Kaynaşlı|Merkez|Yığılca
