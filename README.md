@@ -80,7 +80,7 @@ Bütün tablolar [sarslanoglu/turkish_cities](https://github.com/sarslanoglu/tur
 
 ## 🌐 Telif Hakkı ve Lisans
 
-* *Copyright (C) 2020 by* [keyiflerolsun](https://github.com/keyiflerolsun) ❤️️
+* *Copyright (C) 2026 by* [keyiflerolsun](https://github.com/keyiflerolsun) ❤️️
 * [GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007](https://github.com/keyiflerolsun/TRSehirler/blob/master/LICENSE) *Koşullarına göre lisanslanmıştır..*
 
 ## ♻️ İletişim
