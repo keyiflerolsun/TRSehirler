@@ -49,7 +49,7 @@ uvx trsehirler mahalleler Konya Akşehir
 | `ILLER` | plaka sırasıyla 81 `Il` | |
 | `Bulucu(tablo)` | `bul`un kurallarıyla kendi il ve ilçe tablonda arar | |
 
-- Büyük küçük harf, Türkçe harf ve boşluk ayrımı yoktur: `IZMIR`, `izmir` ve `İzmir` aynıdır. `Afyon`, `Antep`, `İçel`, `Maraş` ve `Urfa` ile `Eyüp`, `Kazan` ve `Ondokuzmayıs` da bulunur.
+- Büyük küçük harf, Türkçe harf ve boşluk ayrımı yoktur: `IZMIR`, `izmir` ve `İzmir` aynıdır. `Afyon`, `Antep`, `İçel`, `Maraş` ve `Urfa` ile `Eyüp`, `Kazan` ve `Ondokuzmayıs` da bulunur; `Bulucu` bunları kendi tablonda da tanır.
 - `bul` ekleri tanır (`Ümraniye'de`, `umraniyedeki`) ve aynı adı taşıyan ilçelerin hepsini verir: `Ereğli` Konya'da da Zonguldak'ta da vardır.
 - `Of`, `Kaş`, `Pazar` gibi gündelik sözcük olan ilçeler cümle içinde tek başına yer sayılmaz; iliyle ya da kesme işaretli ekiyle yazılınca bulunur.
 

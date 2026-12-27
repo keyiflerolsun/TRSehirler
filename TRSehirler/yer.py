@@ -34,8 +34,8 @@ class Bulucu:
     """Yazıdaki yeri il → ilçe adları tablosunda arar. Paketin kendi tablosu için `bul` yeter; kendi tablosu olan (ör. bir kaynağın ilçe
     listesi) aynı kuralları onunla kullanır.
 
-    `baska_ad` tabloda başka adla duran yerleri (sade yazım → tablodaki adın sade yazımı), `gundelik` cümle içinde yer sayılmayan
-    sözcükleri verir."""
+    Afyon, Antep ya da Eyüpsultan gibi ortak kısa, eski ve yeni adlar her tabloda bulunur. `baska_ad` yalnız o tabloya özgü adları (sade
+    yazım → tablodaki adın sade yazımı), `gundelik` cümle içinde yer sayılmayan sözcükleri verir."""
 
     def __init__(self, tablo: Mapping[str, Iterable[str]], baska_ad: Mapping[str, str] = {}, gundelik: Collection[str] = ()):
         self.gundelik = frozenset(gundelik)
@@ -48,6 +48,12 @@ class Bulucu:
             for dizin in (self.iller, self.ilceler):
                 if ad in dizin:
                     dizin[kisa] = dizin[ad]
+        # Ortak adlar iki yönlüdür: tablo "Eyüp" de yazsa "Eyüpsultan" da yazsa ikisi de bulunur. Tablodaki ad önceliklidir.
+        for dizin, adlar in ((self.iller, BASKA_AD), (self.ilceler, ILCE_BASKA_AD)):
+            for ciftler in adlar.items():
+                for ad, oteki in (ciftler, ciftler[::-1]):
+                    if oteki in dizin:
+                        dizin.setdefault(ad, dizin[oteki])
 
     @staticmethod
     def _ara(dizin: dict, sozcukler: list[str], sadeler: list[str]):
@@ -109,7 +115,7 @@ class Bulucu:
         return Yer(il, (), "") if il else None
 
 
-_BULUCU = Bulucu({kayit.ad : kayit.ilceler for kayit in ILLER}, BASKA_AD | ILCE_BASKA_AD, GUNDELIK)
+_BULUCU = Bulucu({kayit.ad : kayit.ilceler for kayit in ILLER}, gundelik=GUNDELIK)
 
 
 def bul(metin: str) -> Yer:

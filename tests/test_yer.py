@@ -78,9 +78,18 @@ class YerTesti(TestCase):
             self.assertEqual(bul(metin).kalan, kalan, metin)
 
     def test_kendi_tablosu(self):
-        bulucu = Bulucu({"Kıbrıs" : ["Lefkoşa"], "Ankara" : ["Kazan", "Of"]}, {"kahramankazan" : "kazan"}, {"of"})
+        bulucu = Bulucu({"Kıbrıs" : ["Lefkoşa"], "Ankara" : ["Kazan", "Of"], "Hatay" : ["Antakya-Defne"]}, {"defne" : "antakyadefne"}, {"of"})
         self.assertEqual(bulucu.bul("kıbrıs lefkoşa").ilceler, (("Kıbrıs", "Lefkoşa"),))
         self.assertEqual(bulucu.bul("Kahramankazan'da").ilceler, (("Ankara", "Kazan"),))
         self.assertEqual(bulucu.bul("bugün kazan açık").ilceler, (("Ankara", "Kazan"),))
         self.assertEqual(bulucu.bul("bugün kazan açık", cumle=False).ilceler, ())
         self.assertEqual(bulucu.bul("bugün of açık").ilceler, ())
+        self.assertEqual(bulucu.bul("Hatay Defne").ilceler, (("Hatay", "Antakya-Defne"),))
+
+    def test_ortak_adlar_her_tabloda(self):
+        """Kısa, eski ve yeni ad iki yönde de bulunur; tabloda ayrı duran ad kendisi kalır."""
+        bulucu = Bulucu({"Afyonkarahisar" : [], "Antep" : [], "İstanbul" : ["Eyüp"]})
+        self.assertEqual([bulucu.bul(ad).il for ad in ("Afyon", "Gaziantep")], ["Afyonkarahisar", "Antep"])
+        self.assertEqual(bulucu.bul("Eyüpsultan'da").ilceler, (("İstanbul", "Eyüp"),))
+        ayri = Bulucu({"A" : ["Eyüp", "Eyüpsultan"]})
+        self.assertEqual([ayri.bul(ad).ilceler[0].ad for ad in ("Eyüp", "Eyüpsultan")], ["Eyüp", "Eyüpsultan"])
