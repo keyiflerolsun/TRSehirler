@@ -2,8 +2,8 @@
 
 """İl kayıtları ve mahalle tabloları.
 
-`tablolar/iller.tsv` bir kez, paket açılırken okunur. Mahalle ve köyler (`tablolar/mahalleler/<plaka>.tsv`) PTT'nin 22 Kasım 2021
-tarihli listesidir; sonraki değişiklikler tabloda yoktur. İlin mahalle dosyası ilk istekte okunur ve bellekte kalır."""
+`tablolar/iller.tsv` bir kez, paket açılırken okunur. Mahalle ve köyler (`tablolar/mahalleler/<plaka>.tsv`) PTT'nin posta
+kodu listesidir, 2025 idari bölünmesiyle tamamlanır (`make update`). İlin mahalle dosyası ilk istekte okunur ve bellekte kalır."""
 
 from .yazi     import sade
 from functools import cache
@@ -75,7 +75,7 @@ def _mahalle_tablosu(plaka: int) -> dict[str, list[list[str]]]:
 
 
 def mahalleler(il_adi: int | str, ilce: str) -> tuple[Mahalle, ...]:
-    """İlçenin mahalle ve köyleri, posta kodlarıyla; il ya da ilçe bulunamazsa boş. Tablo PTT'nin 22 Kasım 2021 listesidir."""
+    """İlçenin mahalle ve köyleri, posta kodlarıyla; il ya da ilçe bulunamazsa boş. Tablo PTT'nin posta kodu listesidir, 2025 idari bölünmesiyle."""
     if not (kayit := il(il_adi)):
         return ()
     aranan = sade(ilce)

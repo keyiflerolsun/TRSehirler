@@ -40,7 +40,7 @@ class VeriTesti(TestCase):
                 for mahalle in kayitlar:
                     self.assertRegex(mahalle.posta_kodu, rf"^{kayit.plaka:02}\d{{3}}$", (kayit.ad, ilce, mahalle))
                     self.assertTrue(mahalle.ad and mahalle.semt)
-        self.assertEqual(toplam, 73280)
+        self.assertEqual(toplam, 73538)
 
         self.assertEqual(mahalleler("adana", "ALADAĞ")[0], ("Akpınar Mah", "Aladağ", "01720"))
         self.assertEqual(mahalleler(42, "akşehir"), mahalleler("Konya", "Akşehir"))

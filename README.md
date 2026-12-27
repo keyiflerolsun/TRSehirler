@@ -55,7 +55,7 @@ uvx trsehirler mahalleler Konya Akşehir
 
 ## Veri
 
-Mahalle, köy ve posta kodları PTT'nin 22 Kasım 2021 tarihli listesidir; sonraki değişiklikler yoktur. Resmî işlemde [güncel kaynağa](https://postakodu.ptt.gov.tr) bakın.
+Mahalle, köy ve posta kodları PTT'nin listesidir; 2025 idari bölünmesindeki yeni yerler [turkiye-api](https://github.com/ubeydeozdmr/turkiye-api) verisiyle (TÜİK, PTT) eklenir. Kapanan bir mahalle listede kalmış olabilir. Resmî işlemde [güncel kaynağa](https://postakodu.ptt.gov.tr) bakın.
 Bütün tablolar [sarslanoglu/turkish_cities](https://github.com/sarslanoglu/turkish_cities) (MIT) verisinden türedi.
 
 ## 0.1.8 ve öncesinden geçiş

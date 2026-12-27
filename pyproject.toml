@@ -1,6 +1,6 @@
 [project]
 name        = "TRSehirler"
-version     = "2026.12.27.1"
+version     = "2026.12.27.2"
 description = "Türkiye'nin il, ilçe ve mahalleleri: plaka, alan kodu, posta kodu ve yazıdan yer bulma. Bağımlılıksız, ağsız; Python ve terminal için."
 keywords    = ["TRSehirler", "KekikAkademi", "keyiflerolsun", "türkiye", "turkey", "il", "ilçe", "mahalle", "plaka", "posta kodu", "adres", "cli"]
 license     = { text = "GPLv3+" }

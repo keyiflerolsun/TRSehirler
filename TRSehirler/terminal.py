@@ -83,7 +83,7 @@ def _ayristirici() -> Ayristirici:
     alt.girdiler.add_argument("metin", nargs="*", default=SUPPRESS, help="aranacak yazı; verilmezse standart girdiden okunur")
 
     alt = komut(
-        "mahalleler", "ilçenin mahalle ve köyleri, posta kodlarıyla (PTT, Kasım 2021)", "JSON: [{ad, semt, posta_kodu}]; bulunamazsa []"
+        "mahalleler", "ilçenin mahalle ve köyleri, posta kodlarıyla (PTT, 2025)", "JSON: [{ad, semt, posta_kodu}]; bulunamazsa []"
     )
     alt.girdiler.add_argument("il", help="ilin adı ya da plakası")
     alt.girdiler.add_argument("ilce", nargs="+", metavar="ilçe", help="ilçenin adı")
