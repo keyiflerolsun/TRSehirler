@@ -46,6 +46,7 @@ class Ayristirici(ArgumentParser):
     def error(self, message):
         for ingilizce, turkce in HATALAR.items():
             message = message.replace(ingilizce, turkce)
+
         self.exit(2, f"{self.format_usage()}hata: {message.removeprefix('argument komut: ')}\nyardım: {self.prog} --help\n")
 
 
@@ -111,12 +112,14 @@ def _il_metni(kayit: Il) -> str:
     for ad, deger in alanlar.items():
         parcalar  = wrap(deger, max(get_terminal_size().columns - en - 2, 20), break_on_hyphens=False)
         satirlar += [f"  {_boya(ad.ljust(en), 2)}{parcalar[0]}", *(" " * (en + 2) + parca for parca in parcalar[1:])]
+
     return "\n".join(satirlar)
 
 
 def _yer_metni(yer: Yer) -> str:
     if not yer.ilceler:
         return yer.il or ""
+
     en = max(len(ilce.il) for ilce in yer.ilceler) + 2
     return "\n".join(f"{ilce.il.ljust(en)}{_boya(ilce.ad, 1)}" for ilce in yer.ilceler)
 
@@ -134,6 +137,7 @@ def _json(sonuc: Any) -> str:
             sonuc = sonuc._asdict()
         case tuple():
             sonuc = [kayit._asdict() for kayit in sonuc]
+
     return dumps(sonuc, ensure_ascii=False)
 
 
@@ -168,6 +172,7 @@ def main() -> int:
         case "bul":
             if not hasattr(istek, "metin") and sys.stdin.isatty():
                 ana.error("eksik: metin")
+
             aranan  = " ".join((" ".join(istek.metin) if hasattr(istek, "metin") else sys.stdin.read()).split())
             sonuc   = bul(aranan)
             bulundu = bool(sonuc.il or sonuc.ilceler)
@@ -184,6 +189,8 @@ def main() -> int:
         _yaz(_json(sonuc))
     elif bulundu:
         _yaz(metin(sonuc))
+
     if not bulundu:
         print(f"bulunamadı: {aranan}", file=sys.stderr)
+
     return 0 if bulundu else 1

@@ -43,8 +43,8 @@ ILLER = tuple(
     for plaka, ad, telefon, bolge, yil, ilceler in _satirlar("iller.tsv")
 )
 
-_ADLAR     = {sade(kayit.ad) : kayit for kayit in ILLER}
-_ADLAR    |= {kisa : _ADLAR[ad] for kisa, ad in BASKA_AD.items()}
+_ADLAR      = {sade(kayit.ad) : kayit for kayit in ILLER}
+_ADLAR     |= {kisa : _ADLAR[ad] for kisa, ad in BASKA_AD.items()}
 _TELEFONLAR = {kod : kayit for kayit in ILLER for kod in kayit.telefon}
 
 
@@ -58,6 +58,7 @@ def il(deger: int | str) -> Il | None:
     plaka = _sayi(deger)
     if plaka is None:
         return _ADLAR.get(sade(str(deger)))
+
     return ILLER[plaka - 1] if 0 < plaka <= len(ILLER) else None
 
 
@@ -71,6 +72,7 @@ def _mahalle_tablosu(plaka: int) -> dict[str, list[list[str]]]:
     tablo = {}
     for ilce, *satir in _satirlar(path.join("mahalleler", f"{plaka:02}.tsv")):
         tablo.setdefault(sade(ilce), []).append(satir)
+
     return tablo
 
 
@@ -78,6 +80,7 @@ def mahalleler(il_adi: int | str, ilce: str) -> tuple[Mahalle, ...]:
     """İlçenin mahalle ve köyleri, posta kodlarıyla; il ya da ilçe bulunamazsa boş. Tablo PTT'nin posta kodu listesidir, 2025 idari bölünmesiyle."""
     if not (kayit := il(il_adi)):
         return ()
+
     aranan = sade(ilce)
     return tuple(
         Mahalle(ad, semt, posta_kodu)

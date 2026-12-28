@@ -46,9 +46,11 @@ def benzer(ad: str, adaylar: dict[str, set[str]], kod: str, eksikler: list[str])
     for aday in adaylar:
         if kok.sub("", aday) == kok.sub("", ad):
             return aday
+
     ayni_kod = [aday for aday, kodlar in adaylar.items() if kod in kodlar]
     if es := next((aday for aday in ayni_kod if yakin(ad, aday, 0.75)), None):
         return es
+
     for aday in ayni_kod:
         if min(len(ad), len(aday)) >= 5 and (ad in aday or aday in ad and sum(aday in eksik for eksik in eksikler) == 1):
             return aday
@@ -65,6 +67,7 @@ def ekle(satirlar: list[list], ilce: str, ad: str, kod: str) -> None:
         yeni = [ilce, "Merkezköyler" if ad.endswith(" Köyü") else ilce, kod, [ad]]
         satirlar.insert(max(no for no, satir in enumerate(satirlar) if satir[0] == ilce) + 1, yeni)
         return
+
     semt  = semtler.most_common(1)[0][0]
     adlar = next(satir[3] for satir in satirlar if satir[:3] == [ilce, semt, kod])
     adlar.insert(next((no for no, var in enumerate(adlar) if sira(var) > sira(ad)), len(adlar)), ad)
@@ -79,6 +82,7 @@ def tamamla(satirlar: list[list], ilce: str, guncel: list[tuple[str, str, str, b
             for ad in adlar:
                 var.setdefault(yer_adi(ad), set()).add(kod)
                 mahalle.add((kendi_adi(ad), kod))
+
     for ad, tur, kod, resmi in guncel:
         ad = re.sub(r"\s*\(.*\)$| Mahalle(si)?$", "", ad)
         yeni.setdefault(kendi_adi(ad), []).append((f"{ad} {tur}", kod, resmi))
@@ -92,11 +96,14 @@ def tamamla(satirlar: list[list], ilce: str, guncel: list[tuple[str, str, str, b
             # "Domaniçkozluca" Domaniç'in "Kozluca"sı, "Merkez Çatören" merkez bucağının "Çatören"idir
             if {(anahtar.removeprefix(on), kod) for on in ("", "merkez", sade(ilce))} & mahalle:
                 continue
+
             if any(ayni == kod and aday not in yeni and yakin(anahtar, aday, 0.85) for aday, ayni in mahalle):
                 continue
+
             if es := benzer(anahtar, fazla, kod, eksikler):
                 del fazla[es]
                 continue
+
             ekle(satirlar, ilce, ad, kod)
             eklenen.append(f"{ilce}: {ad} {kod}")
         elif resmi and len(kayitlar) == 1 and len(var[anahtar]) == 1 and kod not in var[anahtar]:
@@ -107,6 +114,7 @@ def tamamla(satirlar: list[list], ilce: str, guncel: list[tuple[str, str, str, b
                 satir[3].remove(eski)
                 ekle(satirlar, ilce, eski, kod)
                 tasinan.append(f"{ilce}: {eski} {satir[2]} → {kod}")
+
     satirlar[:] = [satir for satir in satirlar if satir[3]]
     return eklenen, tasinan
 
@@ -134,6 +142,7 @@ def main() -> None:
             yeni, degisen = tamamla(satirlar, ilce, guncel[int(dosya.stem), sade(ilce)])
             eklenen += [f"{dosya.stem} {kayit}" for kayit in yeni]
             tasinan += [f"{dosya.stem} {kayit}" for kayit in degisen]
+
         dosya.write_text("".join("\t".join([*satir[:3], "|".join(satir[3])]) + "\n" for satir in satirlar), "utf-8")
 
     print(*(f"+ {kayit}" for kayit in eklenen), *(f"~ {kayit}" for kayit in tasinan), sep="\n")

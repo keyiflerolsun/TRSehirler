@@ -12,4 +12,5 @@ def sade(metin: str) -> str:
     yazi = metin.translate(HARFLER).lower()
     if not yazi.isascii():  # Birleşik yazılmamış harf: "g" + U+0306
         yazi = normalize("NFKD", yazi).lower()
+
     return yazi if yazi.isalnum() and yazi.isascii() else "".join(harf for harf in yazi if harf.isalnum())

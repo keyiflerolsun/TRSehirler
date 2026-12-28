@@ -64,6 +64,7 @@ class TerminalTesti(TestCase):
         for girdi in ((), ("il",), ("telefon",), ("bul",), ("mahalleler",)):
             kod, cikti, _ = kos(*girdi, "--help")
             self.assertEqual((kod, "örnek" in cikti, "trsehirler" in cikti, "usage" in cikti, "arguments" in cikti), (0, True, True, False, False), girdi)
+
         self.assertIn("\nİlçenin mahalle", kos("mahalleler", "--help")[1])
         self.assertRegex(kos("--version")[1], r"^\d{4}\.\d{1,2}\.\d{1,2}(\.\d+)?\n$")
 

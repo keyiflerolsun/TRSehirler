@@ -25,6 +25,7 @@ class YerTesti(TestCase):
             "Ümraniye'deki", "Ümraniye'nin", "Ümraniye'ye", "ÜMRANİYE'DEN", "Ümraniyede eczane var mı", "yarın Ümraniye'ye gidiyoruz"
         ):
             self.assertEqual(yerler(metin), (None, ["İstanbul/Ümraniye"]), metin)
+
         for metin, beklenen in (
             ("Marmara Ereğlisi'nde", (None, ["Tekirdağ/Marmaraereğlisi"])),
             ("marmara ereğlisinde", (None, ["Tekirdağ/Marmaraereğlisi"])),
@@ -61,6 +62,7 @@ class YerTesti(TestCase):
             "çay olur mu", "aralık ayında", "orta boy", "ağrı kesici", "tatlı kiraz", "teşekkürler", "merhaba nasılsın", "Vanlı mısın", "", "?!"
         ):
             self.assertEqual(yerler(metin), (None, []), metin)
+
         for metin, beklenen in (
             ("Of", (None, ["Trabzon/Of"])),
             ("Of'ta eczane", (None, ["Trabzon/Of"])),

@@ -44,10 +44,12 @@ class Bulucu:
         for il, adlar in tablo.items():
             for ad in adlar:
                 self.ilceler.setdefault(sade(ad), []).append(Ilce(il, ad))
+
         for kisa, ad in baska_ad.items():
             for dizin in (self.iller, self.ilceler):
                 if ad in dizin:
                     dizin[kisa] = dizin[ad]
+
         # Ortak adlar iki yönlüdür: tablo "Eyüp" de yazsa "Eyüpsultan" da yazsa ikisi de bulunur. Tablodaki ad önceliklidir.
         for dizin, adlar in ((self.iller, BASKA_AD), (self.ilceler, ILCE_BASKA_AD)):
             for ciftler in adlar.items():
@@ -70,11 +72,13 @@ class Bulucu:
         govde = ad.removesuffix("ki")
         if govde[-2:] not in ("da", "de", "ta", "te"):
             return None
+
         return dizin.get(govde[:-2]) or (dizin.get(govde[:-3]) if govde[-3:-2] == "n" else None)
 
     def _ilce(self, sozcukler: list[str], sadeler: list[str], il: str | None = None) -> tuple[Ilce, ...]:
         if not sozcukler:
             return ()
+
         return tuple(ilce for ilce in self._ara(self.ilceler, sozcukler, sadeler) or () if il in (None, ilce.il))
 
     def bul(self, metin: str, cumle: bool = True) -> Yer:
@@ -101,6 +105,7 @@ class Bulucu:
 
         if il and (len(sozcukler) == 1 or (sadeler[0] in self.iller and sadeler[0] not in self.gundelik)):
             return Yer(il, (), " ".join(sozcukler[1:]))
+
         return Yer(None, (), " ".join(sozcukler))
 
     def _cumlede(self, sozcukler: list[str], sadeler: list[str]) -> Yer | None:
@@ -112,6 +117,7 @@ class Bulucu:
                 parca, yazilar = sozcukler[sira:sira + boy], sadeler[sira:sira + boy]
                 if (ilceler := self._ilce(parca, yazilar, il)) and (il or "".join(yazilar) not in self.gundelik):
                     return Yer(il, ilceler, " ".join(parca))
+
         return Yer(il, (), "") if il else None
 
 

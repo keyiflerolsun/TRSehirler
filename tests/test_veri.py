@@ -11,6 +11,7 @@ class VeriTesti(TestCase):
             ("Hakkâri", "Hakkari"), ("Afyon", "Afyonkarahisar"), ("Afyonkarahisar", "Afyonkarahisar"), ("urfa", "Şanlıurfa"), ("içel", "Mersin")
         ):
             self.assertEqual(il(deger).ad, ad, deger)
+
         for deger in ("", "Kadıköy", 0, 82, -1, "3.5", "²"):
             self.assertIsNone(il(deger), deger)
 
@@ -21,6 +22,7 @@ class VeriTesti(TestCase):
     def test_telefon(self):
         for kod, ad in ((212, "İstanbul"), ("0216", "İstanbul"), ("286", "Çanakkale")):
             self.assertEqual(telefon(kod).ad, ad)
+
         for kod in (999, "", "abc"):
             self.assertIsNone(telefon(kod))
 
@@ -40,6 +42,7 @@ class VeriTesti(TestCase):
                 for mahalle in kayitlar:
                     self.assertRegex(mahalle.posta_kodu, rf"^{kayit.plaka:02}\d{{3}}$", (kayit.ad, ilce, mahalle))
                     self.assertTrue(mahalle.ad and mahalle.semt)
+
         self.assertEqual(toplam, 73538)
 
         self.assertEqual(mahalleler("adana", "ALADAĞ")[0], ("Akpınar Mah", "Aladağ", "01720"))
@@ -49,6 +52,7 @@ class VeriTesti(TestCase):
             self.assertTrue(mahalleler(il_adi, eski))
             self.assertEqual(mahalleler(il_adi, eski), mahalleler(il_adi, ad))
             self.assertIsNone(il(eski))
+
         self.assertEqual((mahalleler("Konya", "Kadıköy"), mahalleler("yok", "Merkez")), ((), ()))
 
     def test_sade(self):
