@@ -10,7 +10,7 @@
 [![Lisans](https://img.shields.io/pypi/l/TRSehirler?logo=gnu&logoColor=white&label=Lisans)](#)
 [![PyPI Yükle](https://github.com/keyiflerolsun/TRSehirler/actions/workflows/pypiYukle.yml/badge.svg)](https://github.com/keyiflerolsun/TRSehirler/actions/workflows/pypiYukle.yml)
 
-*Türkiye'nin 81 ili, 973 ilçesi ve 73.280 mahalle ile köyü; plakadan, alan kodundan ya da yazının içinden. Bağımlılığı yok, ağa çıkmaz.*
+*Türkiye'nin 81 ili, 973 ilçesi ve 73.538 mahalle ile köyü; plakadan, alan kodundan ya da yazının içinden. Bağımlılığı yok, ağa çıkmaz.*
 
 ```python
 from TRSehirler import bul, il, mahalleler, telefon
