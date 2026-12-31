@@ -1,10 +1,17 @@
 # Bu araç @keyiflerolsun tarafından | @KekikAkademi için yazılmıştır.
 
+# Projede elle koşulan her şey burada. Çıktı stili dotfiles'ın ~/.local/lib/KekikStil.sh'ı; yoksa ya da eskiyse iner.
+SHELL         := /bin/bash
+.SHELLFLAGS   := -euo pipefail -c
 .DEFAULT_GOAL := help
+STIL          := grep -qs '^hedefler()' ~/.local/lib/KekikStil.sh || curl -fsSL --connect-timeout 5 --remove-on-error --create-dirs -o ~/.local/lib/KekikStil.sh https://raw.githubusercontent.com/keyiflerolsun/.dotfiles/master/.dots/.local/lib/KekikStil.sh; source ~/.local/lib/KekikStil.sh
 
-help: ## Hedefleri listeler
-	@grep -hE '^[a-z]+:.*##' $(MAKEFILE_LIST) | sed 's/:.*## /\t/' | expand -t 12
+help:
+	@$(STIL)
+	baslik "trsehirler" "Türkiye'nin il, ilçe ve mahalleleri"
+	hedefler Makefile
 
+##@ GELİŞTİRME
 test: ## Testleri koşar, sonunda en yavaş 15 testi yazar
 	@uv run --isolated python -m unittest discover --durations 15 -s tests
 
@@ -17,4 +24,5 @@ build: ## Paketi derler (dist/)
 clean: ## Derleme artıklarını siler
 	@rm -rf dist
 
+.ONESHELL:
 .PHONY: help test update build clean

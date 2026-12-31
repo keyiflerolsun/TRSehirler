@@ -2,13 +2,14 @@
 
 """`trsehirler` komutu: paketin işlevleri terminalden. Çıkış kodu bulununca 0, bulunamayınca 1, yanlış kullanımda 2'dir."""
 
-from .veri    import Il, Mahalle, il, mahalleler, telefon
-from .yer     import Yer, bul
-from argparse import SUPPRESS, ArgumentParser, HelpFormatter
-from json     import dumps
-from shutil   import get_terminal_size
-from textwrap import wrap
-from typing   import Any
+from .veri              import Il, Mahalle, il, mahalleler, telefon
+from .yer               import Yer, bul
+from argparse           import SUPPRESS, ArgumentParser, HelpFormatter
+from importlib.metadata import version
+from json               import dumps
+from shutil             import get_terminal_size
+from textwrap           import wrap
+from typing             import Any
 import os, sys
 
 ORNEKLER = {
@@ -67,6 +68,7 @@ def _ayristirici() -> Ayristirici:
             ])
         )
         alt.secenekler.add_argument("--json", action="store_true", help="sonucu tek JSON olarak yazar")
+
         return alt
 
     alt = komut("il", "adı ya da plakası verilen il", "JSON alanları: plaka, ad, telefon[], bolge, buyuksehir (yıl ya da null), ilceler[]; bulunamazsa null")
@@ -88,6 +90,7 @@ def _ayristirici() -> Ayristirici:
     )
     alt.girdiler.add_argument("il", help="ilin adı ya da plakası")
     alt.girdiler.add_argument("ilce", nargs="+", metavar="ilçe", help="ilçenin adı")
+
     return ana
 
 
@@ -121,6 +124,7 @@ def _yer_metni(yer: Yer) -> str:
         return yer.il or ""
 
     en = max(len(ilce.il) for ilce in yer.ilceler) + 2
+
     return "\n".join(f"{ilce.il.ljust(en)}{_boya(ilce.ad, 1)}" for ilce in yer.ilceler)
 
 
@@ -153,8 +157,6 @@ def main() -> int:
     ana   = _ayristirici()
     istek = ana.parse_args()
     if istek.version:
-        from importlib.metadata import version
-
         _yaz(version("TRSehirler"))
         return 0
 

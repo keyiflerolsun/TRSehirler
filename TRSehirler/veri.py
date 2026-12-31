@@ -82,6 +82,7 @@ def mahalleler(il_adi: int | str, ilce: str) -> tuple[Mahalle, ...]:
         return ()
 
     aranan = sade(ilce)
+
     return tuple(
         Mahalle(ad, semt, posta_kodu)
         for semt, posta_kodu, adlar in _mahalle_tablosu(kayit.plaka).get(ILCE_BASKA_AD.get(aranan, aranan), ())

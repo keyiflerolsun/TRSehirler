@@ -66,6 +66,7 @@ def ekle(satirlar: list[list], ilce: str, ad: str, kod: str) -> None:
     if not semtler:
         yeni = [ilce, "Merkezköyler" if ad.endswith(" Köyü") else ilce, kod, [ad]]
         satirlar.insert(max(no for no, satir in enumerate(satirlar) if satir[0] == ilce) + 1, yeni)
+
         return
 
     semt  = semtler.most_common(1)[0][0]
@@ -116,6 +117,7 @@ def tamamla(satirlar: list[list], ilce: str, guncel: list[tuple[str, str, str, b
                 tasinan.append(f"{ilce}: {eski} {satir[2]} → {kod}")
 
     satirlar[:] = [satir for satir in satirlar if satir[3]]
+
     return eklenen, tasinan
 
 
