@@ -22,11 +22,14 @@ bul("Ümraniye'de nöbetçi eczane").ilceler  # (Ilce(il='İstanbul', ad='Ümran
 mahalleler("Konya", "Akşehir")[0]          # Mahalle(ad='Alanyurt Mah', semt='Akşehir', posta_kodu='42570')
 ```
 
-```bash
-uvx trsehirler il izmir
-uvx trsehirler bul "Ümraniye'de nöbetçi eczane" --json
-uvx trsehirler mahalleler Konya Akşehir
-```
+## Ne nerede
+
+| Yer | Ne |
+|---|---|
+| `TRSehirler/` | Paket ve `trsehirler` komutu |
+| `TRSehirler/tablolar/` | İl, ilçe, mahalle ve posta kodu tabloları |
+| `tools/` | Tabloları güncel açık veriyle tamamlayan betik |
+| [KULLANIM.md](https://github.com/keyiflerolsun/TRSehirler/blob/master/KULLANIM.md) | Bütün işlevler, verinin kaynağı ve eski sürümden geçiş |
 
 ## Ne yapmak istiyorsan
 
@@ -37,42 +40,6 @@ uvx trsehirler mahalleler Konya Akşehir
 | Betikten ya da ajandan kullan | `--json` tek JSON yazar; çıkış kodu 0 bulundu, 1 bulunamadı, 2 yanlış kullanım |
 | async kodda kullan | async kodda da doğrudan çağrılır, `await` gerekmez |
 | Depoda çalış | `make` yaz |
-
-## İşlevler
-
-| İşlev | Döner | Bulunamazsa |
-|---|---|---|
-| `il(ad ya da plaka)` | `Il`: `plaka`, `ad`, `telefon`, `bolge`, `buyuksehir` (yıl), `ilceler` | `None` |
-| `telefon(alan kodu)` | `Il` | `None` |
-| `bul(yazı)` | `Yer`: `il`, `ilceler`, `kalan` | `il` ve `ilceler` boş |
-| `mahalleler(il, ilçe)` | `Mahalle` listesi: `ad`, `semt`, `posta_kodu` | boş |
-| `ILLER` | plaka sırasıyla 81 `Il` | |
-| `Bulucu(tablo)` | `bul`un kurallarıyla kendi il ve ilçe tablonda arar | |
-
-- Büyük küçük harf, Türkçe harf ve boşluk ayrımı yoktur: `IZMIR`, `izmir` ve `İzmir` aynıdır. `Afyon`, `Antep`, `İçel`, `Maraş` ve `Urfa` ile `Eyüp`, `Kazan` ve `Ondokuzmayıs` da bulunur; `Bulucu` bunları kendi tablonda da tanır.
-- `bul` ekleri tanır (`Ümraniye'de`, `umraniyedeki`) ve aynı adı taşıyan ilçelerin hepsini verir: `Ereğli` Konya'da da Zonguldak'ta da vardır.
-- `Of`, `Kaş`, `Pazar` gibi gündelik sözcük olan ilçeler cümle içinde tek başına yer sayılmaz; iliyle ya da kesme işaretli ekiyle yazılınca bulunur.
-
-## Veri
-
-Mahalle, köy ve posta kodları PTT'nin listesidir; 2025 idari bölünmesindeki yeni yerler [turkiye-api](https://github.com/ubeydeozdmr/turkiye-api) verisiyle (TÜİK, PTT) eklenir. Kapanan bir mahalle listede kalmış olabilir. Resmî işlemde [güncel kaynağa](https://postakodu.ptt.gov.tr) bakın.
-Bütün tablolar [sarslanoglu/turkish_cities](https://github.com/sarslanoglu/turkish_cities) (MIT) verisinden türedi.
-
-## 0.1.8 ve öncesinden geçiş
-
-`Sehir` sınıfı kalktı. Eski sürüm PyPI'de duruyor: `pip install TRSehirler==0.1.8`.
-
-| 0.1.8 ve öncesi | Tarihli sürümler |
-|---|---|
-| `Sehir().il("Çanakkale")` | `il("Çanakkale")` |
-| `Sehir().plaka(17)` | `il(17)` |
-| `Sehir().telefon(286)` | `telefon(286)` |
-| `Sehir().ilce("Lapseki")` | `bul("Lapseki")` |
-| `sehir.gorsel(…)`, `sehir.tablo(…)` | `trsehirler il 17`, `trsehirler il 17 --json` |
-| `sehir.anahtarlar()` | `Il._fields` |
-| `sehir.nesne(…).il` | `il(17).ad` |
-| `{"Hata": …}` | `None` ya da boş sonuç |
-| `"Afyon"` | `"Afyonkarahisar"` (`il("afyon")` yine bulur) |
 
 ## 💸 Bağış Yap
 
