@@ -1,0 +1,4 @@
+# Kod standardının proje ayarı (Kekik.standart).
+
+[[project]]
+own_client = { "tools/update_tables.py" = "bağımlılıksız paketin aracı, yalnız standart kütüphane" }
